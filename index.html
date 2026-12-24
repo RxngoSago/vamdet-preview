@@ -8,49 +8,32 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0B5A2B">
 <link rel="icon" href="img/logo.png">
-<style>
-@font-face{font-family:'Andika';font-weight:400;font-display:swap;src:url(fonts/andika-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Andika';font-weight:700;font-display:swap;src:url(fonts/andika-latin-700-normal.woff2) format('woff2')}
-@font-face{font-family:'Bree Serif';font-weight:400;font-display:swap;src:url(fonts/bree-serif-latin-400-normal.woff2) format('woff2')}
-body{margin:0}
-.vam a{color:#0B5A2B}.vam a:hover{color:#10241A}
-.vam a.red{color:#FFFFFF;background:#C80000}.vam a.red:hover{color:#FFFFFF;background:#A30000}
-.vam a.onDark{color:#FFFFFF}.vam a.onDark:hover{color:#CFE8D6}
-.vam a:focus-visible{outline:3px solid #1B6FC2;outline-offset:3px}
-.vam h1,.vam h2,.vam h3{font-family:'Bree Serif',Rockwell,serif;font-weight:400;text-wrap:balance;margin:0}
-.vam p{margin:0;text-wrap:pretty}
-.vam .menu{display:flex;flex-wrap:wrap;align-items:center;gap:0 28px;order:1}
-.gifts{border-collapse:separate;border-spacing:0;overflow:clip}
-.gifts th,.gifts td{text-align:left;vertical-align:top;font-weight:400;padding:14px 16px 14px 0;border-bottom:1px solid #A9C6DE}
-.gifts tbody tr:last-child th,.gifts tbody tr:last-child td{border-bottom:0}
-@media (max-width:760px){.vam .menu{order:3;gap:0 20px;width:100%;justify-content:space-between}.vam .menu .last{display:none}}
-</style>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-<p style="margin:0;padding:8px 20px;background:#10241A;color:#fff;text-align:center;font:400 16px/1.4 Andika,Verdana,sans-serif">Design preview, not the live VAMDET website. Donations are not taken here.</p>
-<div class="vam" style="font-family: Andika, Verdana, sans-serif; font-size: 18px; line-height: 1.5; color: #10241A; background: #FFFFFF; overflow: hidden">
-
+<a class="skip" href="#main">Skip to content</a>
+<p class="bar">Design preview, not the live VAMDET website. Donations are not taken here.</p>
+<div class="vam">
 <header style="max-width: 1240px; margin: 0 auto; padding: 16px clamp(20px, 4vw, 60px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 32px">
-<a href="#top" style="display: block"><img src="img/logo.png" alt="VAMDET, Vanobva kwaMunyikwa Development Trust: home" width="112" height="88" style="display: block; width: 112px; height: 88px; object-fit: contain"></a>
+<a href="index.html" style="display: block"><img src="img/logo.png" alt="VAMDET, Vanobva kwaMunyikwa Development Trust: home" width="112" height="88" style="display: block; width: 112px; height: 88px; object-fit: contain"></a>
 <nav class="menu" aria-label="Main">
-<a href="#work" style="padding: 10px 0; text-decoration: none">Our work</a>
-<a href="#results" style="padding: 10px 0; text-decoration: none">Results</a>
-<a href="#news" style="padding: 10px 0; text-decoration: none">News</a>
-<a href="#about" style="padding: 10px 0; text-decoration: none">About us</a>
-<a class="last" href="#contact" style="padding: 10px 0; text-decoration: none">Contact</a>
+<a href="our-work.html" style="padding: 10px 0; text-decoration: none">Our work</a>
+<a href="results.html" style="padding: 10px 0; text-decoration: none">Results</a>
+<a href="news.html" style="padding: 10px 0; text-decoration: none">News</a>
+<a href="about.html" style="padding: 10px 0; text-decoration: none">About us</a>
+<a class="last" href="contact.html" style="padding: 10px 0; text-decoration: none">Contact</a>
 </nav>
-<a class="red" href="#give" style="padding: 11px 26px; border-radius: 6px; text-decoration: none; font-weight: 700; order: 2">Donate</a>
+<a class="red" href="get-involved.html#give" style="padding: 11px 26px; border-radius: 6px; text-decoration: none; font-weight: 700; order: 2">Donate</a>
 </header>
-
-<main id="top">
+<main id="main">
 <section style="background: #0B5A2B; color: #FFFFFF">
 <div style="max-width: 1240px; margin: 0 auto; padding: clamp(40px, 6vw, 80px) clamp(20px, 4vw, 60px) clamp(36px, 4vw, 56px); display: flex; flex-wrap: wrap; align-items: flex-end; gap: 28px 64px">
 <h1 style="flex: 999 1 560px; min-width: 0; font-size: clamp(42px, 6vw, 80px); line-height: 1.04; letter-spacing: -0.01em">Helping children in rural Gutu stay in school</h1>
 <div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
 <p style="font-size: 19px">VAMDET is a community trust run by volunteers from Munyikwa in Masvingo Province. Since 2016 we have brought books, uniforms and building help to local schools.</p>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px">
-<a class="red" href="#give" style="padding: 13px 28px; border-radius: 6px; text-decoration: none; font-weight: 700">Support a child</a>
-<a class="onDark" href="#results" style="padding: 10px 0">See what gifts have done</a>
+<a class="red" href="get-involved.html#give" style="padding: 13px 28px; border-radius: 6px; text-decoration: none; font-weight: 700">Support a child</a>
+<a class="onDark" href="results.html" style="padding: 10px 0">See what gifts have done</a>
 </div>
 </div>
 </div>
@@ -72,7 +55,7 @@ body{margin:0}
 <tr><th scope="row"><strong style="font-size: 21px">Christmas hampers, given by UK supporters</strong><br><span style="color: #45574C; font-size: 16px">December 2026</span></th><td>Elderly people, widows, orphans and families in Munyikwa</td></tr>
 </tbody>
 </table>
-<a href="#results" style="padding: 10px 0; align-self: flex-start">See every project since 2016</a>
+<a href="results.html" style="padding: 10px 0; align-self: flex-start">See every project since 2016</a>
 </div>
 <figure style="flex: 1 1 380px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 12px">
 <img src="img/kit.jpg" alt="School bags with the VAMDET logo, black school shoes, a green sun hat and uniforms laid out on a blue carpet" width="1186" height="876" style="display: block; width: 100%; height: clamp(300px, 42vw, 560px); object-fit: cover; object-position: 60% 50%">
@@ -136,14 +119,14 @@ body{margin:0}
 <li style="display: flex; flex-wrap: wrap; gap: 0 24px; align-items: baseline"><span style="flex: 0 0 150px; font-family: 'Bree Serif', Rockwell, serif; font-size: 27px">[US$ 00]</span><span style="flex: 1 1 260px">A school bag, shoes and uniform for one pupil</span></li>
 <li style="display: flex; flex-wrap: wrap; gap: 0 24px; align-items: baseline"><span style="flex: 0 0 150px; font-family: 'Bree Serif', Rockwell, serif; font-size: 27px">[US$ 00]</span><span style="flex: 1 1 260px">One child’s school fees for a term</span></li>
 </ul>
-<a class="red" href="#contact" style="align-self: flex-start; padding: 14px 32px; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 20px">Donate now</a>
+<a class="red" href="get-involved.html#give" style="align-self: flex-start; padding: 14px 32px; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 20px">Donate now</a>
 <p style="font-size: 16px">Pay by [ECOCASH NUMBER], [BANK DETAILS] or [ONLINE LINK].</p>
 </div>
 <div style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; color: #10241A; padding: clamp(24px, 3vw, 36px); border-radius: 6px; box-sizing: border-box; display: flex; flex-direction: column; gap: 28px">
 <h2 style="font-size: 29px; line-height: 1.15">Other ways to help</h2>
 <div style="display: flex; flex-direction: column; gap: 4px"><h3 style="font-size: 21px">Give items in the UK</h3><p>We collect clothes, shoes, blankets and school items for families in Munyikwa.</p><a href="https://wa.me/447979922321" style="padding: 8px 0; align-self: flex-start">Arrange a collection on WhatsApp</a></div>
-<div style="display: flex; flex-direction: column; gap: 4px"><h3 style="font-size: 21px">Become a member</h3><p>Open to every Munyikwa resident and to regular supporters. There is a one-off joining fee of [US$ 00].</p><a href="#contact" style="padding: 8px 0; align-self: flex-start">Ask to join</a></div>
-<div style="display: flex; flex-direction: column; gap: 4px"><h3 style="font-size: 21px">Partner with us</h3><p>For companies, churches and donors who want to fund a school project.</p><a href="#contact" style="padding: 8px 0; align-self: flex-start">Talk about a project</a></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><h3 style="font-size: 21px">Become a member</h3><p>Open to every Munyikwa resident and to regular supporters. There is a one-off joining fee of [US$ 00].</p><a href="get-involved.html#member" style="padding: 8px 0; align-self: flex-start">Ask to join</a></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><h3 style="font-size: 21px">Partner with us</h3><p>For companies, churches and donors who want to fund a school project.</p><a href="get-involved.html#partner" style="padding: 8px 0; align-self: flex-start">Talk about a project</a></div>
 </div>
 </div>
 </section>
@@ -151,9 +134,9 @@ body{margin:0}
 <section id="news" style="max-width: 1240px; margin: 0 auto; padding: clamp(64px, 8vw, 112px) clamp(20px, 4vw, 60px); display: flex; flex-wrap: wrap; gap: 32px 72px">
 <h2 style="flex: 1 1 260px; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1">Latest news</h2>
 <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 40px">
-<article style="display: flex; align-items: flex-start; gap: clamp(16px, 2vw, 28px)"><img src="img/hamper.jpg" alt="A hamper of cooking oil and washing powder on a doorstep" width="616" height="616" style="display: block; object-fit: cover; flex: 0 0 auto; width: clamp(88px, 11vw, 140px); height: clamp(88px, 11vw, 140px)"><div style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 6px"><h3 style="font-size: clamp(24px, 2.4vw, 31px); line-height: 1.2"><a href="https://www.facebook.com/reel/4626980600923843/">UK supporters send Christmas hampers home to Munyikwa</a></h3><p>Elderly people, widows, orphans and struggling families received them. We are now collecting for early 2027.</p><p style="color: #45574C; font-size: 16px">December 2026</p></div></article>
-<article style="display: flex; align-items: flex-start; gap: clamp(16px, 2vw, 28px)"><img src="img/computer.jpg" alt="A computer and keyboard on a school desk" width="616" height="616" style="display: block; object-fit: cover; flex: 0 0 auto; width: clamp(88px, 11vw, 140px); height: clamp(88px, 11vw, 140px)"><div style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 6px"><h3 style="font-size: clamp(24px, 2.4vw, 31px); line-height: 1.2"><a href="#news">A school gets a computer and printer, and hampers reach 10 people</a></h3><p>Muchekayaora Secondary School received the equipment as our hamper programme closed.</p><p style="color: #45574C; font-size: 16px">January 2026</p></div></article>
-<article style="display: flex; align-items: flex-start; gap: clamp(16px, 2vw, 28px)"><img src="img/plan.jpg" alt="Drawing of the planned centre, with a children’s home, gardens and a football pitch" width="616" height="588" style="display: block; object-fit: cover; flex: 0 0 auto; width: clamp(88px, 11vw, 140px); height: clamp(88px, 11vw, 140px)"><div style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 6px"><h3 style="font-size: clamp(24px, 2.4vw, 31px); line-height: 1.2"><a href="#news">Our plan for a children’s home and skills centre</a></h3><p>We hope to find rural land for a VAMDET Project Centre that can earn its own income.</p><p style="color: #45574C; font-size: 16px">January 2026</p></div></article>
+<article style="display: flex; align-items: flex-start; gap: clamp(16px, 2vw, 28px)"><img src="img/hamper.jpg" alt="A hamper of cooking oil and washing powder on a doorstep" width="616" height="616" style="display: block; object-fit: cover; flex: 0 0 auto; width: clamp(88px, 11vw, 140px); height: clamp(88px, 11vw, 140px)"><div style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 6px"><h3 style="font-size: clamp(24px, 2.4vw, 31px); line-height: 1.2"><a href="news.html#hampers-2026">UK supporters send Christmas hampers home to Munyikwa</a></h3><p>Elderly people, widows, orphans and struggling families received them. We are now collecting for early 2027.</p><p style="color: #45574C; font-size: 16px">December 2026</p></div></article>
+<article style="display: flex; align-items: flex-start; gap: clamp(16px, 2vw, 28px)"><img src="img/computer.jpg" alt="A computer and keyboard on a school desk" width="616" height="616" style="display: block; object-fit: cover; flex: 0 0 auto; width: clamp(88px, 11vw, 140px); height: clamp(88px, 11vw, 140px)"><div style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 6px"><h3 style="font-size: clamp(24px, 2.4vw, 31px); line-height: 1.2"><a href="news.html#computer">A school gets a computer and printer, and hampers reach 10 people</a></h3><p>Muchekayaora Secondary School received the equipment as our hamper programme closed.</p><p style="color: #45574C; font-size: 16px">January 2026</p></div></article>
+<article style="display: flex; align-items: flex-start; gap: clamp(16px, 2vw, 28px)"><img src="img/plan.jpg" alt="Drawing of the planned centre, with a children’s home, gardens and a football pitch" width="616" height="588" style="display: block; object-fit: cover; flex: 0 0 auto; width: clamp(88px, 11vw, 140px); height: clamp(88px, 11vw, 140px)"><div style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 6px"><h3 style="font-size: clamp(24px, 2.4vw, 31px); line-height: 1.2"><a href="news.html#centre">Our plan for a children’s home and skills centre</a></h3><p>We hope to find rural land for a VAMDET Project Centre that can earn its own income.</p><p style="color: #45574C; font-size: 16px">January 2026</p></div></article>
 </div>
 </section>
 
@@ -163,7 +146,7 @@ body{margin:0}
 <h2 style="font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1">Run by the people of Munyikwa</h2>
 <p style="max-width: 34em">Watson Chatiza started VAMDET with other sons and daughters of the community. Today 9 trustees and 60 members give their time. We are non-profit and not tied to any political party.</p>
 <p style="max-width: 34em">Registered trust MA0000660/2016.</p>
-<a href="#about" style="padding: 10px 0; align-self: flex-start">More about VAMDET</a>
+<a href="about.html" style="padding: 10px 0; align-self: flex-start">More about VAMDET</a>
 </div>
 <figure style="flex: 1 1 320px; max-width: 420px; min-width: 0; margin: 0; display: flex; flex-direction: column; gap: 12px">
 <img src="img/team.jpg" alt="Four people smile with their arms around each other under a tree, one in a VAMDET T-shirt" width="616" height="616" style="display: block; object-fit: cover; width: 100%; aspect-ratio: 1; height: auto">
@@ -172,7 +155,6 @@ body{margin:0}
 </div>
 </section>
 </main>
-
 <footer id="contact" style="background: #10241A; color: #FFFFFF">
 <div style="max-width: 1240px; margin: 0 auto; padding: clamp(56px, 6vw, 80px) clamp(20px, 4vw, 60px) 40px; display: flex; flex-direction: column; gap: 48px">
 <div style="display: flex; flex-wrap: wrap; gap: 32px 72px; align-items: flex-start">
@@ -194,6 +176,7 @@ body{margin:0}
 <div style="display: flex; flex-wrap: wrap; gap: 0 24px"><a class="onDark" href="https://www.facebook.com/vamdevtrust" style="padding: 8px 0">Facebook</a><a class="onDark" href="https://www.instagram.com/VANOBVAKWAMUNYIKWADEV" style="padding: 8px 0">Instagram</a><a class="onDark" href="https://youtube.com/@vamdettrust" style="padding: 8px 0">YouTube</a><a class="onDark" href="https://tiktok.com/@infovamdetrust.co.zw" style="padding: 8px 0">TikTok</a></div>
 </div>
 </div>
+<nav class="footnav" aria-label="Footer"><a class="onDark" href="our-work.html">Our work</a><a class="onDark" href="results.html">Results</a><a class="onDark" href="news.html">News</a><a class="onDark" href="photos.html">Photos</a><a class="onDark" href="about.html">About us</a><a class="onDark" href="get-involved.html">Ways to help</a><a class="onDark" href="contact.html">Contact</a></nav>
 <p style="font-size: 16px; color: #C5D6CB">Together we can make our community fly high. © 2026 VAMDET</p>
 </div>
 </footer>
