@@ -12,7 +12,7 @@ body{margin:0}
 .gifts{border-collapse:separate;border-spacing:0;overflow:clip}
 .gifts th,.gifts td{text-align:left;vertical-align:top;font-weight:400;padding:14px 16px 14px 0;border-bottom:1px solid #A9C6DE}
 .gifts tbody tr:last-child th,.gifts tbody tr:last-child td{border-bottom:0}
-@media (max-width:760px){.vam .menu{order:3;gap:0 20px;width:100%;justify-content:space-between}.vam .menu .last{display:none}}
+@media (max-width:760px){.vam .menu{order:3;width:100%;display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:0 16px}}
 
 .vam .menu a[aria-current]{color:#10241A;font-weight:700}
 .skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;z-index:9;background:#fff;color:#10241A;padding:12px 16px}
@@ -38,6 +38,8 @@ body{margin:0}
 .bank{margin:0;display:flex;flex-direction:column}.bank dt{color:#45574C;font-size:16px}.bank dd{margin:0 0 14px;font-size:22px;font-weight:700;font-variant-numeric:tabular-nums}
 .costs td,.vam .costs thead th:last-child{text-align:right;padding-right:0;font-variant-numeric:tabular-nums}.costs tbody tr:last-child th,.costs tbody tr:last-child td{border-bottom:2px solid #10241A}.costs tfoot th,.costs tfoot td{border:0}
 .names{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px 24px;font-size:20px}
+.split{display:flex;gap:4px;height:48px;max-width:38em}.split span{background:#0B5A2B}.split span+span{background:#7FA9C9}
+.key{margin:0;display:flex;flex-direction:column;gap:16px}.key dt{font-weight:700}.key i{display:inline-block;width:16px;height:16px;margin-right:10px;background:#0B5A2B}.key i.b{background:#7FA9C9}.key dd{margin:0;font-family:'Bree Serif',Rockwell,serif;font-size:27px}.key dd.muted{font:400 16px/1.5 Andika,Verdana,sans-serif}
 .price{font-family:'Bree Serif',Rockwell,serif;font-size:27px}
 .field{display:flex;flex-direction:column;gap:6px}.field label{font-weight:700}
 .field input,.field textarea{font:inherit;color:inherit;padding:12px;border:1px solid #6B7F73;border-radius:6px;background:#fff;box-sizing:border-box;width:100%}
